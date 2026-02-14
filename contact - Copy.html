@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNIVERSITY | CONTACT US</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    
+    <style>
+        body { font-family: 'Poppins', sans-serif; overflow-x: hidden; margin: 0; padding: 0; }
+
+        /* --- Header Section --- */
+        .header-about {
+            min-height: 50vh;
+            background-image: linear-gradient(rgba(4,9,30,0.5), rgba(4,9,30,0.5)), url('graduation-concept-with-students-holding-blank-certificate-template_23-2148201847.avif');
+            background-position: center;
+            background-size: cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+            position: relative;
+        }
+
+        /* --- Navbar --- */
+        .navbar { position: absolute; top: 0; width: 100%; z-index: 1000; padding: 15px 0; }
+        .navbar-brand img { width: 70px; height: 70px; border-radius: 50%; transition: 1s; margin-left: 20px;}
+        .navbar-brand img:hover { transform: rotate(360deg); }
+        .nav-link { color: white !important; font-weight: 500; margin-left: 15px; }
+
+        /* --- Google Map --- */
+        .map { padding: 80px 0; width: 80%; margin: auto; }
+        .map iframe { width: 100%; height: 450px; border-radius: 10px; }
+
+        /* --- Contact Info & Form --- */
+        .contact-us { padding-bottom: 80px; }
+        .contact-col { margin-bottom: 30px; }
+        .contact-col div { display: flex; align-items: center; margin-bottom: 40px; }
+        .contact-col div i { font-size: 28px; color: crimson; margin-right: 30px; }
+        .contact-col div h5 { margin-bottom: 5px; color: #555; font-weight: 400; }
+        .contact-col div p { padding: 0; color: #777; }
+
+        /* --- Contact Form --- */
+        .contact-form { background: #f0f0f0; padding: 30px; border-radius: 10px; }
+        .contact-form input, .contact-form textarea { width: 100%; padding: 15px; outline: none; border: 1px solid #ccc; margin-bottom: 17px; background: #fff; border-radius: 5px; }
+        
+        /* --- Footer --- */
+        .footer { text-align: center; padding: 50px 20px; }
+        .social i { font-size: 20px; margin: 0 15px; cursor: pointer; transition: 0.3s; }
+        .social .fa-facebook-f { color: #1877F2; }
+        .social .fa-twitter { color: #1DA1F2; }
+        .social .fa-linkedin-in { color: #0077B5; }
+        .social .fa-youtube { color: #FF0000; }
+        .footer { text-align: center; padding: 50px 20px; background: #f8f9fa; }
+        .social i { font-size: 20px; margin: 0 10px; cursor: pointer; transition: 0.3s; }
+        .social .fa-facebook-f:hover { color: #006aff; }
+
+        /* Mobile Adjustments */
+        @media (max-width: 768px) {
+            .map { width: 95%; padding: 40px 0; }
+            .map iframe { height: 300px; }
+            .header-about h3 { font-size: 30px; }
+            .navbar-brand img { margin-left: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="header-about">
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
+                <a class="navbar-brand" href="#"><img src="university-background-flat-style_23-2147760414.avif" alt="Logo"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">HOME</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about- Copy.html">ABOUT</a></li>
+                        <li class="nav-item"><a class="nav-link" href="courses-Copy.html">COURSES</a></li>
+                        <li class="nav-item"><a class="nav-link" href="blogs - Copy.html">BLOG</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact - Copy.html">CONTACT</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <div class="contant">
+            <h1 class="fw-bold text-uppercase">Contact Us</h1>
+        </div>
+    </section>
+
+    <section class="map">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d13693.3088320499!2d31.378469!3d31.040948!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14f79db7a9053547%3A0xf8dab30bad134!2sMansoura%2C%20Dakahlia%20Governorate!5e0!3m2!1sen!2seg!4v1700000000000" allowfullscreen="" loading="lazy"></iframe>
+    </section>
+
+    <section class="contact-us container">
+        <div class="row">
+            <div class="col-md-6 contact-col">
+                <div>
+                    <i class="fa-solid fa-house"></i>
+                    <span>
+                        <h5>Al-Gesh St, Behind Egypt Air</h5>
+                        <p>Mansoura, Gharbeia, Egypt</p>
+                    </span>
+                </div>
+                <div>
+                    <i class="fa-solid fa-phone"></i>
+                    <span>
+                        <h5>+20 123 456 7890</h5>
+                        <p>Monday to Saturday, 10 AM to 6 PM</p>
+                    </span>
+                </div>
+                <div>
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>
+                        <h5>info@university.edu.eg</h5>
+                        <p>Email us your query anytime</p>
+                    </span>
+                </div>
+            </div>
+            
+            <div class="col-md-6 contact-form">
+                <form>
+                    <input type="text" placeholder="Enter Your Name" required>
+                    <input type="email" placeholder="Enter Your Email" required>
+                    <input type="text" placeholder="Enter Subject" required>
+                    <textarea rows="5" placeholder="Message" required></textarea>
+                    <button type="submit" class="btn btn-outline-primary px-5">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer border-top">
+        <h4 class="fw-bold">ABOUT US</h4>
+        <p class="container text-muted" style="max-width: 700px;">We are here to help you achieve your academic goals. Feel free to reach out to us for any information.</p>
+        <div class="social my-4">
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-linkedin-in"></i>
+            <i class="fa-brands fa-youtube"></i>
+        </div>
+        <p>Made By Menna Bahgat <i class="fa-regular fa-heart text-danger"></i> Thank You</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

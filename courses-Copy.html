@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNIVERSITY | Courses</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    
+    <style>
+        body { font-family: 'Poppins', sans-serif; overflow-x: hidden; margin: 0; padding: 0; }
+
+        /* --- Navbar --- */
+        .navbar { position: absolute; top: 0; width: 100%; z-index: 1000; padding: 15px 0; background: transparent !important; }
+        .navbar-brand img { width: 65px; height: 65px; border-radius: 50%; transition: 1s; }
+        .navbar-brand img:hover { transform: rotate(360deg); }
+        .nav-link { color: white !important; font-weight: 500; margin-left: 15px; }
+        .nav-link::after { content: ""; width: 0%; height: 2px; display: block; background: #006aff; transition: 0.5s; margin: auto; }
+        .nav-link:hover::after { width: 100%; }
+
+        /* --- Header --- */
+        .header-about {
+            min-height: 50vh;
+            background-image: linear-gradient(rgba(4,9,30,0.5), rgba(4,9,30,0.5)), url('graduation-concept-with-students-holding-blank-certificate-template_23-2148201847.avif');
+            background-position: center;
+            background-size: cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+
+        /* --- Courses Section --- */
+        .courses { padding: 80px 0; text-align: center; }
+        .courses .card {
+            background: #a7ddf7;
+            border-radius: 15px;
+            transition: 0.5s;
+            border: none;
+            padding: 20px;
+        }
+        .courses .card:hover { box-shadow: 0 0 20px rgba(0, 106, 255, 0.5); transform: translateY(-10px); }
+
+        /* --- Facilities Section --- */
+        .future { padding: 60px 0; background: #fff; text-align: center; }
+        .futurediv { margin-bottom: 30px; }
+        .futurediv img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 15px;
+        }
+        .futurediv h4 { margin-top: 15px; font-weight: 600; }
+
+        /* --- Footer --- */
+        .footer { text-align: center; padding: 50px 20px; background: #f8f9fa; }
+        .social i { font-size: 20px; margin: 0 10px; cursor: pointer; transition: 0.3s; }
+        .social .fa-facebook-f:hover { color: #006aff; }
+
+        /* Responsive Fixes */
+        @media (max-width: 991px) {
+            .navbar-collapse { background: rgba(0,0,0,0.9); padding: 20px; border-radius: 10px; margin-top: 10px; }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="header-about">
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
+                <a class="navbar-brand" href="#"><img src="university-background-flat-style_23-2147760414.avif" alt="Logo"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">HOME</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about- Copy.html">ABOUT</a></li>
+                        <li class="nav-item"><a class="nav-link" href="courses-Copy.html">COURSES</a></li>
+                        <li class="nav-item"><a class="nav-link" href="blogs - Copy.html">BLOG</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact - Copy.html">CONTACT</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <div class="contant">
+            <h1 class="display-3 fw-bold">OUR COURSES</h1>
+        </div>
+    </section>
+
+    <section class="courses container">
+        <div class="mb-5">
+            <h2>Our Courses We Offer</h2>
+            <p class="text-muted">Explore our professional and advanced programs designed for your future.</p>
+        </div>
+        <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Challenge</h5>
+                        <p class="card-text">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Quas obcaecati sit dicta facere nisi nulla. Ut rem deserunt ab?</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Professional</h5>
+                        <p class="card-text">Advance your career with our industry-leading certifications and hands-on training projects.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100">
+                    <div class="card-body">
+                        <h5 class="card-title fw-bold">Advanced</h5>
+                        <p class="card-text">Master your skills with deep-dive technical courses designed for experts and enthusiasts.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="future container">
+        <div class="mb-5">
+            <h1>Our Facilities</h1>
+            <p class="text-muted">We provide the best environment for learning and growth.</p>
+        </div>
+        <div class="row">
+            <div class="col-md-4 futurediv">
+                <img src="young-student-learning-library_23-2149215402.avif" alt="Library">
+                <h4>World Class Library</h4>
+                <p>Access thousands of books and digital resources in our modern library.</p>
+            </div>
+            <div class="col-md-4 futurediv">
+                <img src="authentic-scenes-plus-size-males-playing-basketball_52683-145026.avif" alt="Sports">
+                <h4>Largest Play Ground</h4>
+                <p>Focus on your physical health with our professional sports facilities.</p>
+            </div>
+            <div class="col-md-4 futurediv">
+                <img src="interior-shot-cafe-with-chairs-near-bar-with-wooden-tables_181624-1669.avif" alt="Cafe">
+                <h4>Modern Cafeteria</h4>
+                <p>Relax and recharge in our comfortable and healthy food court.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <h4 class="fw-bold">ABOUT US</h4>
+        <p class="container text-muted" style="max-width: 700px;">We are a leading university dedicated to excellence in education and research. Join us to build your future today.</p>
+        <div class="social my-4">
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-linkedin-in"></i>
+            <i class="fa-brands fa-youtube"></i>
+        </div>
+        <p>Made With <i class="fa-regular fa-heart text-danger"></i> By Menna Bahgat. Thank You</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

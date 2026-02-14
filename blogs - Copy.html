@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNIVERSITY | BLOG</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    
+    <style>
+        body { font-family: 'Poppins', sans-serif; overflow-x: hidden; }
+
+        /* --- Header Section --- */
+        .header-about {
+            min-height: 50vh;
+            background-image: linear-gradient(rgba(4,9,30,0.5), rgba(4,9,30,0.5)), url('graduation-concept-with-students-holding-blank-certificate-template_23-2148201847.avif');
+            background-position: center;
+            background-size: cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+
+        /* --- Navbar --- */
+        .navbar { position: absolute; top: 0; width: 100%; z-index: 1000; padding: 15px 0; background: transparent !important; }
+        .navbar-brand img { width: 65px; height: 65px; border-radius: 50%; transition: 1s; }
+        .nav-link { color: white !important; font-weight: 500; margin-left: 15px; }
+
+        /* --- Blog Layout --- */
+        .blog-content { padding: 60px 0; }
+        .blog-left img { width: 100%; border-radius: 15px; margin-bottom: 20px; }
+        .blog-left h2 { font-weight: 700; color: #333; margin: 20px 0; }
+        .blog-left p { color: #777; line-height: 1.8; text-align: justify; }
+
+        /* --- Sidebar (Blog Right) --- */
+        .blog-right { background: #fff; padding: 20px; border-radius: 10px; box-shadow: 0 0 15px rgba(0,0,0,0.1); }
+        .blog-right h3 { background: #0091ff; color: white; padding: 10px; text-align: center; border-radius: 5px; font-size: 20px; }
+        .category-item { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid #eee; color: #555; }
+
+        /* --- Comment Form --- */
+        .comment-box { border: 1px solid #ccc; padding: 30px; margin-top: 50px; border-radius: 15px; background: #f9f9f9; }
+        .comment-box h3 { margin-bottom: 20px; font-weight: 600; }
+        .comment-box input, .comment-box textarea { width: 100%; margin-bottom: 15px; border: 1px solid #ddd; padding: 12px; border-radius: 5px; }
+
+        /* --- Footer --- */
+        .footer { text-align: center; padding: 50px 20px; background: #f8f9fa; }
+        .social i { font-size: 20px; margin: 0 10px; cursor: pointer; transition: 0.3s; }
+        .social .fa-facebook-f:hover { color: #006aff; }
+        /* Responsive Mobile Fix */
+        @media (max-width: 991px) {
+            .navbar-collapse { background: rgba(0,0,0,0.9); padding: 20px; border-radius: 10px; }
+            .blog-right { margin-top: 40px; }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="header-about">
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
+                <a class="navbar-brand" href="#"><img src="university-background-flat-style_23-2147760414.avif" alt="Logo"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                       <li class="nav-item"><a class="nav-link" href="index.html">HOME</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about- Copy.html">ABOUT</a></li>
+                        <li class="nav-item"><a class="nav-link" href="courses-Copy.html">COURSES</a></li>
+                        <li class="nav-item"><a class="nav-link" href="blogs - Copy.html">BLOG</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact - Copy.html">CONTACT</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <div class="contant">
+            <h1 class="fw-bold">Blog & Online Programs</h1>
+        </div>
+    </section>
+
+    <div class="container blog-content">
+        <div class="row">
+            <div class="col-lg-8 blog-left">
+                <img src="cheerful-happy-graduates-fooling-smiling-making-selfie_176420-14305.jpg" alt="Graduates">
+                <h2>Our Certificate & Online Program For 2024</h2>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptas est esse numquam alias, voluptatem at excepturi libero tenetur repellendus nulla nesciunt similique, vitae exercitationem. Soluta, amet officia odio at inventore ipsum quidem laudantium ad?</p>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reprehenderit perferendis sint delectus eum hic sapiente tempora, soluta dolore magnam cumque distinctio, dignissimos quos vitae. Unde dolorum, repellendus asperiores dolorem alias nesciunt porro veniam ducimus.</p>
+                
+                <div class="comment-box">
+                    <h3>Write Your Comment</h3>
+                    <form>
+                        <input type="text" placeholder="Enter Your Name" required>
+                        <input type="email" placeholder="Enter Your Email" required>
+                        <textarea rows="5" placeholder="Your Comment" required></textarea>
+                        <button type="submit" class="btn btn-primary px-4 py-2">Post Comment</button>
+                    </form>
+                </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="blog-right">
+                    <h3>Post Categories</h3>
+                    <div class="category-item"><span>Web Development</span><span>21</span></div>
+                    <div class="category-item"><span>Data Analytics</span><span>15</span></div>
+                    <div class="category-item"><span>Python</span><span>10</span></div>
+                    <div class="category-item"><span>Algorithm</span><span>13</span></div>
+                    <div class="category-item"><span>Android Development</span><span>17</span></div>
+                    <div class="category-item"><span>Computer Science</span><span>30</span></div>
+                    <div class="category-item"><span>iOS Development</span><span>15</span></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <h4 class="fw-bold">ABOUT US</h4>
+        <p class="container text-muted" style="max-width: 700px;">We are committed to providing the best online resources and certifications for students worldwide.</p>
+        <div class="social my-4">
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-linkedin-in"></i>
+            <i class="fa-brands fa-youtube"></i>
+        </div>
+        <p>Made By Menna Bahgat <i class="fa-regular fa-heart text-danger"></i> Thank You</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

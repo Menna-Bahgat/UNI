@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNIVERSITY | About Us</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body { font-family: 'Poppins', sans-serif; margin: 0; padding: 0; overflow-x: hidden; }
+
+        /* --- Navbar Style --- */
+        .navbar { position: absolute; top: 0; left: 0; width: 100%; z-index: 1000; padding: 15px 0; background: transparent !important; }
+        .navbar-brand img { width: 65px; height: 65px; border-radius: 50%; transition: 1s; border: 2px solid rgba(255,255,255,0.2); }
+        .navbar-brand img:hover { transform: rotate(360deg); border-color: #006aff; }
+        .nav-link { color: white !important; font-weight: 500; margin: 0 10px; position: relative; }
+        .nav-link::after { content: ""; width: 0%; height: 2px; display: block; background-color: #006aff; transition: 0.5s; margin: auto; }
+        .nav-link:hover::after { width: 100%; }
+
+        /* --- Header About --- */
+        .header-about {
+            width: 100%;
+            min-height: 60vh;
+            background-image: linear-gradient(rgba(4, 9, 30, 0.5), rgba(4, 9, 30, 0.5)), url('graduation-concept-with-students-holding-blank-certificate-template_23-2148201847.avif');
+            background-position: center;
+            background-size: cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-align: center;
+        }
+        .header-about h1 { font-size: clamp(2.5rem, 8vw, 4rem); font-weight: 700; margin-top: 80px; }
+
+        /* --- Meeting Section (About Content) --- */
+        .meeting { padding: 80px 0; }
+        .about-text h2 { font-weight: 700; color: #333; margin-bottom: 20px; }
+        .about-text p { color: #777; line-height: 1.8; margin-bottom: 25px; text-align: justify; }
+        .meeting img { width: 100%; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); }
+
+        /* --- Footer --- */
+        .footer { text-align: center; padding: 60px 20px; background: #f8f9fa; }
+        .footer h4 { font-weight: 600; margin-bottom: 20px; }
+        .social-icons i { font-size: 22px; margin: 0 15px; color: #333; transition: 0.3s; cursor: pointer; }
+        .social-icons .fa-facebook-f:hover { color: #1877F2; }
+        .social-icons .fa-twitter:hover { color: #1DA1F2; }
+        .social-icons .fa-linkedin-in:hover { color: #0A66C2; }
+        .social-icons .fa-youtube:hover { color: #FF0000; }
+
+        /* Mobile Adjustments */
+        @media (max-width: 991px) {
+            .navbar-collapse { background: rgba(0,0,0,0.9); border-radius: 10px; padding: 20px; margin-top: 15px; }
+            .meeting { text-align: center; }
+            .meeting img { margin-top: 40px; }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="header-about">
+        <nav class="navbar navbar-expand-lg navbar-dark">
+            <div class="container">
+                <a class="navbar-brand" href="#"><img src="university-background-flat-style_23-2147760414.avif" alt="Logo"></a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">HOME</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about- Copy.html">ABOUT</a></li>
+                        <li class="nav-item"><a class="nav-link" href="courses-Copy.html">COURSES</a></li>
+                        <li class="nav-item"><a class="nav-link" href="blogs - Copy.html">BLOG</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact - Copy.html">CONTACT</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <h1>ABOUT US</h1>
+    </section>
+
+    <section class="meeting container">
+        <div class="row align-items-center">
+            <div class="col-lg-6 about-text">
+                <h2>We Are Made The Future Easy</h2>
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi error ipsum ratione aut consequuntur saepe magni architecto. 
+                    Alias labore enim at debitis ea iusto molestiae fugiat soluta corrupti quis. 
+                    Our university is dedicated to providing students with the tools they need to succeed in a rapidly changing world.
+                </p>
+                <p>
+                    We combine tradition with innovation, ensuring that every graduate leaves with not only a degree but a vision for their future career.
+                </p>
+                <a href="#" class="btn btn-outline-primary px-4 py-2">MORE DETAILS</a>
+            </div>
+            <div class="col-lg-6">
+                <img src="group-people-working-out-business-plan-office_1303-15779.avif" alt="Our Team" class="img-fluid">
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <h4>ABOUT US</h4>
+        <p class="container">Lorem ipsum dolor sit amet, consectetur adipisicing elit. A sit enim quos eaque, quisquam velit nostrum soluta.</p>
+        <div class="social-icons mb-4">
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-linkedin-in"></i>
+            <i class="fa-brands fa-youtube"></i>
+        </div>
+        <p>Made With <i class="fa-regular fa-heart" style="color: crimson;"></i> By Menna Bahgat. Thank You</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
